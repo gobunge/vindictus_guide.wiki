@@ -27,7 +27,7 @@
 + 1차 무기 (배틀필러 - 기둥)
     
     + [기둥카록 A to Z](https://gall.dcinside.com/mabi_heroes/9728539)
-    + []
+    + [블래스터 기초 가이드](https://gall.dcinside.com/mabi_heroes/9751941)
 
 
 
