@@ -13,6 +13,8 @@
 + 1차 무기(롱블레이드)
 
     + [아무도 안보는 채찍 간단공략(스압, 데이터)](https://gall.dcinside.com/mabi_heroes/9712702)
+    + [채찍 배율표 보고가삼](https://gall.dcinside.com/mabi_heroes/9696088)
+
 
 + 2차 무기(윕 - 채찍)
 
