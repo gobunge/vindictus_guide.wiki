@@ -12,7 +12,7 @@
 ## 2.1 아리샤
 + 1차 무기(롱블레이드)
 
-    +[아무도 안보는 채찍 간단공략(스압, 데이터)](https://gall.dcinside.com/mabi_heroes/9712702)
+    + [아무도 안보는 채찍 간단공략(스압, 데이터)](https://gall.dcinside.com/mabi_heroes/9712702)
 
 + 2차 무기(윕 - 채찍)
 
