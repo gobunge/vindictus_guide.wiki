@@ -22,4 +22,8 @@
 
 ## 2.2 카록
 + 1차 무기 (배틀필러 - 기둥)
+    
+    + [기둥카록 A to Z](https://gall.dcinside.com/mabi_heroes/9728539)
+
+
 + 2차 무기 (블래스터) 
