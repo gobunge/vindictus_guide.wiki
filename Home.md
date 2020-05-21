@@ -1,1 +1,1 @@
-Welcome to the vindictus_guide wiki!
+마비노기 영웅전 관련 정보들을 모아놓는 위키 페이지입니다.
