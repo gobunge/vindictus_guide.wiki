@@ -21,9 +21,14 @@
     +
 
 ## 2.2 카록
+
++ [동영상으로 돌아온 힘겨루기 공략](https://gall.dcinside.com/mabi_heroes/9580290)
+
 + 1차 무기 (배틀필러 - 기둥)
     
     + [기둥카록 A to Z](https://gall.dcinside.com/mabi_heroes/9728539)
+    + []
+
 
 
 + 2차 무기 (블래스터) 
