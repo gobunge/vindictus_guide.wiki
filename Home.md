@@ -1,1 +1,19 @@
 마비노기 영웅전 관련 정보들을 모아놓는 위키 페이지입니다.
+
+---
+
+# 1. 장비 
+
++ [늒네들이 고민하는 아스무기와 밀레무기의 진화트리](https://gall.dcinside.com/mabi_heroes/9700689)
++ [뉴비 및 복귀자들을 위한 악세 팁](https://gall.dcinside.com/mabi_heroes/9460153)
++ [뉴비, 연어 템세팅 기초 가이드](https://gall.dcinside.com/mabi_heroes/9805638)
+
+# 2. 캐릭터
+## 2.1 아리샤
++ 1차 무기(롱블레이드)
+
+    +[아무도 안보는 채찍 간단공략(스압, 데이터)](https://gall.dcinside.com/mabi_heroes/9712702)
+
++ 2차 무기(윕 - 채찍)
+
+    +
