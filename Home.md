@@ -18,7 +18,8 @@
 
 + 2차 무기(윕 - 채찍)
 
-    + [아무도 안보는 채찍 간단 공략](https://gall.dcinside.com/mabi_heroes/9712702)
+    + [아무도 안보는 채찍 간단공략(스압, 데이터)](https://gall.dcinside.com/mabi_heroes/9712702)
+    + [채찍 배율표 보고가삼](https://gall.dcinside.com/mabi_heroes/9696088)
 
 ## 2.2 카록
 
@@ -32,3 +33,7 @@
 
 
 + 2차 무기 (블래스터) 
+
+## 2.3 레서
+
++ [레서 공략만 핵심 정리](https://gall.dcinside.com/mabi_heroes/9577285)
