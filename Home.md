@@ -37,3 +37,7 @@
 ## 2.3 레서
 
 + [레서 공략만 핵심 정리](https://gall.dcinside.com/mabi_heroes/9577285)
+
+## 2.4 이비
+
++ [탭비 하려는 사람들을 위한 스태프 이비 기초 가이드](https://gall.dcinside.com/mabi_heroes/9773191)
