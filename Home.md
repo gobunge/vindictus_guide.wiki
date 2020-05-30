@@ -50,3 +50,4 @@
 + 1차 무기(그레이트 소드)
 
 + 2차 무기(테이드) 
+    + [내가 하는 테이드 운용법](https://gall.dcinside.com/mabi_heroes/9808828)
