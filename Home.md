@@ -18,7 +18,7 @@
 
 + 2차 무기(윕 - 채찍)
 
-    +
+    + [아무도 안보는 채찍 간단 공략](https://gall.dcinside.com/mabi_heroes/9712702)
 
 ## 2.2 카록
 
