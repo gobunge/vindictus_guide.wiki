@@ -10,8 +10,11 @@
 
 # 2. 육성 및 노기 
 ## 2.1 육성
+
     + [념글보고 50일차 좆뉴비가 뉴비용 공략 써본다](https://gall.dcinside.com/mabi_heroes/9680029)
+
 ## 2.2 노기
+
     + [삭제되서 다시쓰는 중정노기 완성본](https://gall.dcinside.com/mabi_heroes/9528794)
 
 # 3. 캐릭터
