@@ -52,7 +52,7 @@
 
 ## 3.6 미리
 
-    + [너네들이 모를수도 있는 미리 팁](https://gall.dcinside.com/mabi_heroes/9443493)
++ [너네들이 모를수도 있는 미리 팁](https://gall.dcinside.com/mabi_heroes/9443493)
 
 ## 3.7 카이 
 
