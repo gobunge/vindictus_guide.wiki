@@ -32,6 +32,9 @@
 
 + 2차 무기 (블래스터) 
 
+    + [블래스터 기초 가이드](https://gall.dcinside.com/mabi_heroes/9751941)
+
+
 ## 3.3 레서
 
 + [레서 공략만 핵심 정리](https://gall.dcinside.com/mabi_heroes/9577285)
@@ -60,3 +63,7 @@
 
 + 2차 무기(총)
     + [아무도 관심 없는 총카이 팁](https://gall.dcinside.com/mabi_heroes/9739329) 
+
+## 3.8 미울
+
++ [미울 아가레스 소소한 팁]()
