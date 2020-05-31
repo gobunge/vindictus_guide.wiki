@@ -8,9 +8,11 @@
 + [뉴비 및 복귀자들을 위한 악세 팁](https://gall.dcinside.com/mabi_heroes/9460153)
 + [뉴비, 연어 템세팅 기초 가이드](https://gall.dcinside.com/mabi_heroes/9805638)
 
-# 2. 육성
-
-+ [념글보고 50일차 좆뉴비가 뉴비용 공략 써본다](https://gall.dcinside.com/mabi_heroes/9680029)
+# 2. 육성 및 노기 
+## 2.1 육성
+    + [념글보고 50일차 좆뉴비가 뉴비용 공략 써본다](https://gall.dcinside.com/mabi_heroes/9680029)
+## 2.2 노기
+    + [삭제되서 다시쓰는 중정노기 완성본](https://gall.dcinside.com/mabi_heroes/9528794)
 
 # 3. 캐릭터
 ## 3.1 아리샤
