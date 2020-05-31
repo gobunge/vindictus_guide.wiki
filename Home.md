@@ -15,7 +15,7 @@
 
 ## 2.2 노기
 
-    + [삭제되서 다시쓰는 중정노기 완성본](https://gall.dcinside.com/mabi_heroes/9528794)
++ [삭제되서 다시쓰는 중정노기 완성본](https://gall.dcinside.com/mabi_heroes/9528794)
 
 # 3. 캐릭터
 ## 3.1 아리샤
